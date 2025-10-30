@@ -1,0 +1,144 @@
+/* --- General Body and Font Styling --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    box-sizing: border-box;
+    background-color: #f0f2f5;
+}
+
+/* --- Blue background for user page --- */
+.user-page-bg {
+    background-color: #e7f3ff;
+}
+
+/* --- Card Layout --- */
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+/* --- NEW: Header styling INSIDE the card --- */
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #dddfe2;
+}
+
+.card-logo {
+    height: 45px; /* Slightly smaller logo for inside the card */
+    width: auto;
+    margin-right: 12px;
+}
+
+.card-title {
+    font-size: 1.1rem; /* Adjusted font size */
+    font-weight: 600;
+    color: #1d2129;
+    margin: 0; /* Remove default margin */
+}
+
+/* --- Typography --- */
+h2 {
+    color: #1d2129;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+/* --- Form Styling --- */
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9em;
+    color: #606770;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #1877f2;
+    box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+    outline: none;
+}
+
+/* --- Button Styling --- */
+button {
+    width: 100%;
+    padding: 0.8rem;
+    background: linear-gradient(45deg, #1877f2, #3b5998);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s;
+    margin-top: 1rem;
+}
+
+button:hover {
+    transform: scale(1.02);
+}
+
+button:disabled {
+    background: #9dbfec;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* --- Message & Status Styling --- */
+.message {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-weight: bold;
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-size: 0.95em;
+}
+
+/* --- Admin Page Specific --- */
+/* (These styles won't affect the user page but are kept for the admin page) */
+.admin-section {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #dddfe2;
+}
+
+#location-status {
+    font-size: 0.9em;
+    padding: 0;
+    margin-top: 0.5rem;
+}
